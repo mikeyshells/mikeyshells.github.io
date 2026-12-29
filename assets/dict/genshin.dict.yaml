@@ -130,6 +130,7 @@ use_preset_vocabulary: true
 地脉衍出	di mai yan chu	2
 坎瑞亚的	kan rui ya de	2
 塔德菈	ta de la	2
+天理	tian li	2
 奇械发条备件	qi xie fa tiao bei jian	2
 奈芙尔	nai fu er	2
 安娜	an na	2
@@ -633,6 +634,7 @@ use_preset_vocabulary: true
 佩切尔斯卡娅	pei qie er si ka ya	1
 佩夫佐娃	pei fu zuo wa	1
 佩尔曼雅	pei er man ya	1
+佩希塔	pei xi ta	1
 佩拉格娅	pei la ge ya	1
 佩蕾	pei lei	1
 佩里恰	pei li qia	1
@@ -717,8 +719,10 @@ use_preset_vocabulary: true
 克利姆	ke li mu	1
 克尼亚泽夫	ke ni ya ze fu	1
 克林索尔	ke lin suo er	1
+克柳什娜	ke liu shen na	1
 克洛琳德	ke luo lin de	1
 克洛达尔	ke luo da er	1
+克瓦什宁娜	ke wa shen ning na	1
 克维库	ke wei ku	1
 克罗丽丝	ke luo li si	1
 克莱门汀线	ke lai men ting xian	1
@@ -822,6 +826,7 @@ use_preset_vocabulary: true
 冒险就要朝着远方	mao xian jiu yao chao zhe yuan fang	1
 冒险等阶	mao xian deng jie	1
 冒险诀窍	mao xian jue qiao	1
+军械宫	jun xie gong	1
 农民的宝藏	nong min de bao zang	1
 冥思者	ming si zhe	1
 冥鱼	ming yu	1
@@ -934,6 +939,7 @@ use_preset_vocabulary: true
 分流识海	fen liu shi hai	1
 切夏斯卡娅	qie xia si ka ya	1
 切尔托娃	qie er tuo wa	1
+切尔诺娃	qie er nuo wa	1
 切片辖域	qie pian xia yu	1
 切片辖域寻宝罗盘	qie pian xia yu xun bao luo pan	1
 切玛利的遮荫	qie ma li de zhe yin	1
@@ -961,6 +967,7 @@ use_preset_vocabulary: true
 初露之源	chu lu zhi yuan	1
 判官儿	pan guan er	1
 判测胜券本征	pan ce sheng quan ben zheng	1
+利什科娃	li shen ke wa	1
 利别科	li bie ke	1
 利奥奈区	li ao nai qu	1
 利弗	li fu	1
@@ -970,8 +977,10 @@ use_preset_vocabulary: true
 利鸟芭	li niao ba	1
 别再冲了	bie zai chong le	1
 别尔斯基	bie er si ji	1
+别廖佐娃	bie liao zuo wa	1
 别斯特洛夫	bie si te luo fu	1
 别蕾娜	bie lei na	1
+别雷	bie lei	1
 到灯塔去	dao deng ta qu	1
 刹诃伐罗学院	sha he fa luo xue yuan	1
 刺梨小径	ci li xiao jing	1
@@ -1005,6 +1014,7 @@ use_preset_vocabulary: true
 加斯帕德	jia si pa de	1
 加普依	jia pu yi	1
 加林娜	jia lin na	1
+加洛夫	jia luo fu	1
 加莉娜	jia li na	1
 努乌	nu wu	1
 努尔	nu er	1
@@ -1033,6 +1043,7 @@ use_preset_vocabulary: true
 勒拉	lei la	1
 勒波特钟表店	lei bo te zhong biao dian	1
 勒莫迪埃	lei mo di ai	1
+勒蜜	lei mi	1
 勘定奉行	kan ding feng xing	1
 勘探机	kan tan ji	1
 勘探钻机	kan tan zuan ji	1
@@ -1266,6 +1277,7 @@ use_preset_vocabulary: true
 古德温	gu de wen	1
 古恩希尔德家族	gu en xi er de jia zu	1
 古拉卜	gu la bo	1
+古提	gu ti	1
 古斯托特	gu si tuo te	1
 古时孤影	gu shi gu ying	1
 古月风暴研究所	gu yue feng bao yan jiu suo	1
@@ -1541,6 +1553,7 @@ use_preset_vocabulary: true
 在此	zai ci	1
 在生命的寓所	zai sheng ming de yu suo	1
 在稻妻	zai dao qi	1
+地下室人	di xia shi ren	1
 地下水泽	di xia shui ze	1
 地下矿区	di xia kuang qu	1
 地中之盐	di zhong zhi yan	1
@@ -1594,6 +1607,7 @@ use_preset_vocabulary: true
 埃斯蒙德	ai si meng de	1
 埃斯诺尔	ai si nuo er	1
 埃松	ai song	1
+埃森叶娃	ai sen ye wa	1
 埃泽	ai ze	1
 埃洛雯	ai luo wen	1
 基尼奇	ji ni qi	1
@@ -1774,7 +1788,6 @@ use_preset_vocabulary: true
 天火之冠	tian huo zhi guan	1
 天牛之章	tian niu zhi zhang	1
 天狼之章	tian lang zhi zhang	1
-天理	tian li	1
 天理长驱	tian li chang qu	1
 天目十五	tian mu shi wu	1
 天目影打刀	tian mu ying da dao	1
@@ -1904,6 +1917,7 @@ use_preset_vocabulary: true
 奶油鲑鱼汤	nai you gui yu tang	1
 奶酱鲜鱼	nai jiang xian yu	1
 奶香菌菇脆塔	nai xiang jun gu cui ta	1
+她所眷爱的世界	ta suo juan ai de shi jie	1
 她是	ta shi	1
 她的宫殿正坍塌向风雪	ta de gong dian zheng tan ta xiang feng xue	1
 她的禁闭时间	ta de jin bi shi jian	1
@@ -2003,6 +2017,7 @@ use_preset_vocabulary: true
 宁宁	ning ning	1
 宁希姬娅	ning xi ji ya	1
 宁禄	ning lu	1
+宇佐	yu zuo	1
 守候之翼	shou hou zhi yi	1
 守护之心	shou hu zhi xin	1
 守护的增殖生命体	shou hu de zeng zhi sheng ming ti	1
@@ -2043,6 +2058,7 @@ use_preset_vocabulary: true
 安菲莎	an fei sha	1
 安菲萨	an fei sa	1
 安藤	an teng	1
+安辛格	an xin ge	1
 安雅	an ya	1
 安饶之野	an rao zhi ye	1
 完全不对	wan quan bu dui	1
@@ -2077,6 +2093,7 @@ use_preset_vocabulary: true
 宣判	xuan pan	1
 室罗婆耽学院	shi luo po dan xue yuan	1
 宫地	gong di	1
+宫廷女仆的自我修养	gong ting nv pu de zi wo xiu yang	1
 宫廷烤鱼	gong ting kao yu	1
 宵宫	xiao gong	1
 家主大人	jia zhu da ren	1
@@ -2221,6 +2238,7 @@ use_preset_vocabulary: true
 居勒什	ju lei shen	1
 居尔城	ju er cheng	1
 居尔城墟	ju er cheng xu	1
+居斯塔夫	ju si ta fu	1
 居民请求	ju min qing qiu	1
 居简	ju jian	1
 山上	shan shang	1
@@ -2269,6 +2287,7 @@ use_preset_vocabulary: true
 崇高大道	chong gao da dao	1
 崎岖石厅	qi qu shi ting	1
 嵌合梭地兽	qian he suo di shou	1
+嵌合海盘兽	qian he hai pan shou	1
 嵌合神骨的蛇姬	qian he shen gu de she ji	1
 嵌合种	qian he zhong	1
 嵌合翼象兽	qian he yi xiang shou	1
@@ -2306,6 +2325,7 @@ use_preset_vocabulary: true
 巨龙与自由之歌	ju long yu zi you zhi ge	1
 巫婆	wu po	1
 已逝去的末日	yi shi qu de mo ri	1
+巴亚廷斯基	ba ya ting si ji	1
 巴兰	ba lan	1
 巴尔	ba er	1
 巴尔泽布	ba er ze bu	1
@@ -2332,9 +2352,11 @@ use_preset_vocabulary: true
 布匹	bu pi	1
 布图琳娜	bu tu lin na	1
 布基纳	bu ji na	1
+布尔加科夫	bu er jia ke fu	1
 布尔采夫	bu er cai fu	1
 布布莉克	bu bu li ke	1
 布希柯	bu xi ke	1
+布林乔夫	bu lin qiao fu	1
 布柳什科	bu liu shen ke	1
 布法蒂公馆	bu fa di gong guan	1
 布洛克	bu luo ke	1
@@ -2371,6 +2393,7 @@ use_preset_vocabulary: true
 帕兰	pa lan	1
 帕加尔	pa jia er	1
 帕华娅	pa hua ya	1
+帕南比	pa nan bi	1
 帕卡	pa ka	1
 帕哈岛	pa ha dao	1
 帕帕	pa pa	1
@@ -2384,6 +2407,7 @@ use_preset_vocabulary: true
 帕维兹拉万	pa wei zi la wan	1
 帕维兹拉万陛下沉迷于无智的镇灵奴隶们所搭建的奇观	pa wei zi la wan bi xia chen mi yu wu zhi de zhen ling nu li men suo da jian de qi guan	1
 帕维尔	pa wei er	1
+帕芙洛娃	pa fu luo wa	1
 帕芙琳娜	pa fu lin na	1
 帕蒂沙兰	pa di sha lan	1
 帕蒂沙兰布丁	pa di sha lan bu ding	1
@@ -2506,6 +2530,7 @@ use_preset_vocabulary: true
 度假村	du jia cun	1
 度过长日的方式	du guo zhang ri de fang shi	1
 康加玛托	kang jia ma tuo	1
+康定斯基	kang ding si ji	1
 康波雷	kang bo lei	1
 康纳	kang na	1
 延塔莎	yan ta sha	1
@@ -2533,6 +2558,7 @@ use_preset_vocabulary: true
 引理	yin li	1
 引索客	yin suo ke	1
 引蝶之章	yin die zhi zhang	1
+弗兹列夫	fu zi lie fu	1
 弗兹达洛	fu zi da luo	1
 弗拉德	fu la de	1
 弗拉戈夫	fu la ge fu	1
@@ -2786,21 +2812,25 @@ use_preset_vocabulary: true
 扎因	zha yin	1
 扎坎小吃摊	zha kan xiao chi tan	1
 扎尔卡娅	zha er ka ya	1
+扎尔诺夫	zha er nuo fu	1
 扎拉	zha la	1
 扎根态	zha gen tai	1
 扎洛宾娜	zha luo bin na	1
 扎莫罗夫	zha mo luo fu	1
 打手丘丘人	da shou qiu qiu ren	1
+托伊沃	tuo yi wo	1
 托佐兹之岛	tuo zuo zi zhi dao	1
 托克	tuo ke	1
 托奇特莉	tuo qi te li	1
 托尔戈夫	tuo er ge fu	1
 托尔特克	tuo er te ke	1
 托尔芬	tuo er fen	1
+托托尔	tuo tuo er	1
 托明娜	tuo ming na	1
 托泰克	tuo tai ke	1
 托皮娅	tuo pi ya	1
 托萨利斯	tuo sa li si	1
+托霞	tuo xia	1
 托马	tuo ma	1
 扣三丝	kou san si	1
 执律庭	zhi lv ting	1
@@ -2847,6 +2877,7 @@ use_preset_vocabulary: true
 拉瓦特	la wa te	1
 拉祖莫夫斯基	la zu mo fu si ji	1
 拉花咖啡	la hua ka fei	1
+拉蒂穆	la di mu	1
 拉蒂米尔	la di mi er	1
 拉赫曼	la he man	1
 拉达	la da	1
@@ -2993,6 +3024,7 @@ use_preset_vocabulary: true
 整理后的笔记	zheng li hou de bi ji	1
 文仔	wen zai	1
 文寻	wen xun	1
+文德	wen de	1
 文心豆腐	wen xin dou fu	1
 文火慢炖腌笃鲜	wen huo man dun yan du xian	1
 斑劫	ban jie	1
@@ -3021,6 +3053,8 @@ use_preset_vocabulary: true
 斯彭西安号	si peng xi an hao	1
 斯捷潘	si jie pan	1
 斯捷潘尼扬	si jie pan ni yang	1
+斯温图尔	si wen tu er	1
+斯特凡	si te fan	1
 斯特里诺夫	si te li nuo fu	1
 斯特鲁日娜	si te lu ri na	1
 斯科尔娜娅	si ke er na ya	1
@@ -3052,6 +3086,7 @@ use_preset_vocabulary: true
 方块戏法	fang kuai xi fa	1
 方妮雅	fang ni ya	1
 方格尔	fang ge er	1
+施密丁	shi mi ding	1
 施拉姆	shi la mu	1
 施芮娅	shi rui ya	1
 旅时者	lv shi zhe	1
@@ -3203,6 +3238,7 @@ use_preset_vocabulary: true
 映影书写札记	ying ying shu xie zha ji	1
 春景花房	chun jing hua fang	1
 春曦画桃符	chun xi hua tao fu	1
+春潮	chun chao	1
 春香窑	chun xiang yao	1
 昭心	zhao xin	1
 昭武翎羽	zhao wu ling yu	1
@@ -3213,7 +3249,9 @@ use_preset_vocabulary: true
 晦暗刻像	hui an ke xiang	1
 晨星与月的晓歌	chen xing yu yue de xiao ge	1
 晨曦酒庄	chen xi jiu zhuang	1
+晨间的秩序	chen jian de zhi xu	1
 普克莱	pu ke lai	1
+普列妮策	pu lie ni ce	1
 普契涅拉	pu qi nie la	1
 普威则	pu wei ze	1
 普尔希娜光钉	pu er xi na guang ding	1
@@ -3371,6 +3409,7 @@ use_preset_vocabulary: true
 未能达成超越之水	wei neng da cheng chao yue zhi shui	1
 未谢幕者	wei xie mu zhe	1
 末光之剑	mo guang zhi jian	1
+本无正解	ben wu zheng jie	1
 本瑟姆	ben se mu	1
 本相元件	ben xiang yuan jian	1
 朱南	zhu nan	1
@@ -3499,6 +3538,7 @@ use_preset_vocabulary: true
 查帕莉	cha pa li	1
 查耶维奇	cha ye wei qi	1
 查霍尔	cha huo er	1
+柯凡斯卡娅	ke fan si ka ya	1
 柯塔娜	ke ta na	1
 柯奇妲	ke qi da	1
 柯娅	ke ya	1
@@ -3574,7 +3614,10 @@ use_preset_vocabulary: true
 梅利尼科夫	mei li ni ke fu	1
 梅姬斯图斯	mei ji si tu si	1
 梅娜卡里商铺	mei na ka li shang pu	1
+梅尔佐娃	mei er zuo wa	1
+梅尔金	mei er jin	1
 梅康顿	mei kang dun	1
+梅托	mei tuo	1
 梅拉	mei la	1
 梅日娜娅	mei ri na ya	1
 梅枝	mei zhi	1
@@ -3752,11 +3795,13 @@ use_preset_vocabulary: true
 水量侦测晶体	shui liang zhen ce jing ti	1
 水铳重卫士	shui chong zhong wei shi	1
 永不停歇的修炼	yong bu ting xie de xiu lian	1
+永冬的恩典	yong dong de en dian	1
 永凝冻土	yong ning dong tu	1
 永恒	yong heng	1
 永恒的信仰	yong heng de xin yang	1
 永恒的守护者	yong heng de shou hu zhe	1
 永恒绿洲	yong heng lv zhou	1
+永恒超验统辖矩阵	yong heng chao yan tong xia ju zhen	1
 永无止境的研究	yong wu zhi jing de yan jiu	1
 永续机芯	yong xu ji xin	1
 求学漫漫路	qiu xue man man lu	1
@@ -3777,6 +3822,7 @@ use_preset_vocabulary: true
 汤雯	tang wen	1
 沃伊图	wo yi tu	1
 沃克列先斯基	wo ke lie xian si ji	1
+沃兰德	wo lan de	1
 沃尔塔宁	wo er ta ning	1
 沃尔格斯卡娅	wo er ge si ka ya	1
 沃摩延	wo mo yan	1
@@ -3864,6 +3910,7 @@ use_preset_vocabulary: true
 波洛	bo luo	1
 波洛维科娃	bo luo wei ke wa	1
 波爱修斯	bo ai xiu si	1
+波赫娜	bo he na	1
 波隆斯基	bo long si ji	1
 波顿	bo dun	1
 泥染的刀镡	ni ran de dao chan	1
@@ -3884,6 +3931,7 @@ use_preset_vocabulary: true
 洛恩	luo en	1
 洛恩的	luo en de	1
 洛朗	luo lang	1
+洛柯蒂	luo ke di	1
 洛梅	luo mei	1
 洛森莎尔	luo sen sha er	1
 洛浦希娜	luo pu xi na	1
@@ -3930,6 +3978,7 @@ use_preset_vocabulary: true
 流行音乐	liu xing yin yue	1
 浅濑神社	qian lai shen she	1
 浅濑神社代宫司	qian lai shen she dai gong si	1
+浆果酥酥卷	jiang guo su su juan	1
 浊水喷吐幻灵	zhuo shui pen tu huan ling	1
 浊水幻灵	zhuo shui huan ling	1
 浊水幻灵克星	zhuo shui huan ling ke xing	1
@@ -4390,9 +4439,11 @@ use_preset_vocabulary: true
 牦牦驮兽	mao mao tuo shou	1
 物归原主	wu gui yuan zhu	1
 物理	wu li	1
+特伦多夫	te lun duo fu	1
 特别温暖的地方	te bie wen nuan de di fang	1
 特别的	te bie de	1
 特别的御神签	te bie de yu shen qian	1
+特奥非尔	te ao fei er	1
 特定的道路	te ding de dao lu	1
 特尔克西	te er ke xi	1
 特尔克西的奇幻历险	te er ke xi de qi huan li xian	1
@@ -4714,6 +4765,7 @@ use_preset_vocabulary: true
 白铁大剑	bai tie da jian	1
 白银伴星	bai yin ban xing	1
 白雨心弦	bai yu xin xian	1
+白雪	bai xue	1
 白露与黑潮的序诗	bai lu yu hei chao de xu shi	1
 白露区	bai lu qu	1
 白马仙人	bai ma xian ren	1
@@ -4812,6 +4864,7 @@ use_preset_vocabulary: true
 破冰踏雪的回音	po bing ta xue de hui yin	1
 破坏的增殖生命体	po huai de zeng zhi sheng ming ti	1
 破岩锐刃	po yan rui ren	1
+破损的燧石	po sun de sui shi	1
 破损的面具	po sun de mian ju	1
 破旧的刀镡	po jiu de dao chan	1
 破烂骨头商店	po lan gu tou shang dian	1
@@ -4854,6 +4907,7 @@ use_preset_vocabulary: true
 祖尔宛	zu er wan	1
 祖拜尔剧场	zu bai er ju chang	1
 祖潘科	zu pan ke	1
+祖罗夫	zu luo fu	1
 祖莉亚	zu li ya	1
 祖遗庙宇	zu yi miao yu	1
 祝圣交响乐	zhu sheng jiao xiang yue	1
@@ -4947,9 +5001,11 @@ use_preset_vocabulary: true
 科德	ke de	1
 科扎特利	ke zha te li	1
 科斯特利茨基	ke si te li ci ji	1
+科斯特卡	ke si te ka	1
 科洛列夫茨基剧院	ke luo lie fu ci ji ju yuan	1
 科洛夫	ke luo fu	1
 科洛德纳娅	ke luo de na ya	1
+科洛托夫	ke luo tuo fu	1
 科潘	ke pan	1
 科研的动力	ke yan de dong li	1
 科科庞	ke ke pang	1
@@ -5013,6 +5069,7 @@ use_preset_vocabulary: true
 究古考察	jiu gu kao cha	1
 究极霸王超级魔剑	jiu ji ba wang chao ji mo jian	1
 穷寇猛追	qiong kou meng zhui	1
+穷鬼	qiong gui	1
 穹境示现之夜	qiong jing shi xian zhi ye	1
 空之执政	kong zhi zhi zheng	1
 空之杯	kong zhi bei	1
@@ -5154,6 +5211,7 @@ use_preset_vocabulary: true
 纯水骑士	chun shui qi shi	1
 纯白骑士	chun bai qi shi	1
 纱中幽兰	sha zhong you lan	1
+纳克兰	na ke lan	1
 纳华钦之跃	na hua qin zhi yue	1
 纳博内区	na bo nei qu	1
 纳博内番茄盅	na bo nei fan qie zhong	1
@@ -5236,6 +5294,7 @@ use_preset_vocabulary: true
 绯沙盐沼	fei sha yan zhao	1
 绯红玉髓	fei hong yu sui	1
 绯花之壶	fei hua zhi hu	1
+维亚泽姆斯基	wei ya ze mu si ji	1
 维克塞	wei ke sai	1
 维克多	wei ke duo	1
 维克拉姆	wei ke la mu	1
@@ -5246,6 +5305,7 @@ use_preset_vocabulary: true
 维多梅克	wei duo mei ke	1
 维奇琳	wei qi lin	1
 维娜	wei na	1
+维尔穆德	wei er mu de	1
 维尔芒	wei er mang	1
 维尼皮	wei ni pi	1
 维恩歌莱号	wei en ge lai hao	1
@@ -5293,11 +5353,13 @@ use_preset_vocabulary: true
 罗伯特	luo bo te	1
 罗兰	luo lan	1
 罗叔	luo shu	1
+罗德亚	luo de ya	1
 罗捷丹斯基	luo jie dan si ji	1
 罗斯季斯拉夫	luo si ji si la fu	1
 罗斯玛丽	luo si ma li	1
 罗杰	luo jie	1
 罗杰飞行器	luo jie fei xing qi	1
+罗格沃德	luo ge wo de	1
 罗泽尔	luo ze er	1
 罗洛	luo luo	1
 罗网勾针	luo wang gou zhen	1
@@ -5431,6 +5493,7 @@ use_preset_vocabulary: true
 至强融合	zhi qiang rong he	1
 至高的智慧	zhi gao de zhi hui	1
 至高领主	zhi gao ling zhu	1
+致无垢的黎明	zhi wu gou de li ming	1
 致水神	zhi shui shen	1
 致自由之风	zhi zi you zhi feng	1
 舍身步道	she shen bu dao	1
@@ -5593,6 +5656,7 @@ use_preset_vocabulary: true
 茜涅特	qian nie te	1
 茜特菈莉	qian te la li	1
 茨博隆	ci bo long	1
+茨维塔耶娃	ci wei ta ye wa	1
 茨韦特科夫	ci wei te ke fu	1
 茱萸	zhu yu	1
 茶会	cha hui	1
@@ -5665,6 +5729,7 @@ use_preset_vocabulary: true
 莉娜夏	li na xia	1
 莉安歌	li an ge	1
 莉安的苦恼	li an de ku nao	1
+莉布莎	li bu sha	1
 莉普哈特	li pu ha te	1
 莉洁卡	li jie ka	1
 莉琉	li liu	1
@@ -5698,6 +5763,7 @@ use_preset_vocabulary: true
 莫尔斯果酿	mo er si guo niang	1
 莫尔泰区	mo er tai qu	1
 莫德斯特	mo de si te	1
+莫罗佐娃	mo luo zuo wa	1
 莫罗医生	mo luo yi sheng	1
 莫里兹提尔	mo li zi ti er	1
 莫里斯	mo li si	1
@@ -5725,6 +5791,7 @@ use_preset_vocabulary: true
 莱莱可	lai lai ke	1
 莱赫妲尔	lai he da er	1
 莱里	lai li	1
+莲娜	lian na	1
 莲子禽蛋羹	lian zi qin dan geng	1
 莲花酥	lian hua su	1
 莺儿	ying er	1
@@ -5747,10 +5814,12 @@ use_preset_vocabulary: true
 菲谢尔	fei xie er	1
 菲谢尔的作者	fei xie er de zuo zhe	1
 菲谢尔皇女夜谭	fei xie er huang nv ye tan	1
+菲里刻	fei li ke	1
 萃凝晶	cui ning jing	1
 萃华木	cui hua mu	1
 萌蘖的竹笋	meng nie de zhu sun	1
 萍姥姥	ping lao lao	1
+萍末	ping mo	1
 萍溪	ping xi	1
 萝卜时蔬汤	luo bo shi shu tang	1
 萝茜金娜	luo qian jin na	1
@@ -5975,6 +6044,7 @@ use_preset_vocabulary: true
 褪色红绸	tui shai hong chou	1
 西口	xi kou	1
 西尔弗	xi er fu	1
+西布里德	xi bu li de	1
 西帕克	xi pa ke	1
 西廷	xi ting	1
 西拉杰	xi la jie	1
@@ -5984,6 +6054,7 @@ use_preset_vocabulary: true
 西格德	xi ge de	1
 西梅	xi mei	1
 西福斯的月光	xi fu si de yue guang	1
+西科拉	xi ke la	1
 西芒	xi mang	1
 西蒙	xi meng	1
 西西	xi xi	1
@@ -6047,6 +6118,7 @@ use_preset_vocabulary: true
 试验型超燃灯	shi yan xing chao ran deng	1
 诗汇之章	shi hui zhi zhang	1
 话事处	hua shi chu	1
+详寻殊异之理	xiang xun shu yi zhi li	1
 诶嘿	ei hei	1
 请仙	qing xian	1
 请勿靠近	qing wu kao jin	1
@@ -6086,6 +6158,7 @@ use_preset_vocabulary: true
 谢尔比乌斯	xie er bi wu si	1
 谢尔盖耶维奇	xie er gai ye wei qi	1
 谢斯芬赫	xie si fen he	1
+谢格洛夫	xie ge luo fu	1
 谢米亚金	xie mi ya jin	1
 谢贝蕾妲小姐	xie bei lei da xiao jie	1
 谢赫祖拜尔	xie he zu bai er	1
@@ -6133,6 +6206,7 @@ use_preset_vocabulary: true
 费奥多罗夫娜	fei ao duo luo fu na	1
 费奥潘	fei ao pan	1
 费索勒	fei suo lei	1
+费萨尔	fei sa er	1
 费迪南德	fei di nan de	1
 贾尔贾	jia er jia	1
 贾拉康	jia la kang	1
@@ -6185,12 +6259,14 @@ use_preset_vocabulary: true
 赫尔妲	he er da	1
 赫尔曼	he er man	1
 赫尔洛克变奏曲	he er luo ke bian zou qu	1
+赫尔米	he er mi	1
 赫布里穆	he bu li mu	1
 赫得蔚格	he de wei ge	1
 赫恩	he en	1
 赫斯塔尔	he si ta er	1
 赫斯珀利德斯之馆	he si po li de si zhi guan	1
 赫曼努比斯	he man nu bi si	1
+赫洁沃卡	he jie wo ka	1
 赫芙那梵茵斯	he fu na fan yin si	1
 赫诺夫	he nuo fu	1
 赫里沙夫	he li sha fu	1
@@ -6273,6 +6349,7 @@ use_preset_vocabulary: true
 达伊尼尔	da yi ni er	1
 达妮什瓦	da ni shen wa	1
 达妮卡	da ni ka	1
+达妮卡收到的小礼物	da ni ka shou dao de xiao li wu	1
 达尔戈	da er ge	1
 达尔维什	da er wei shen	1
 达尼拉	da ni la	1
@@ -6425,6 +6502,7 @@ use_preset_vocabulary: true
 醅蜜	pei mi	1
 醉汉峡	zui han xia	1
 采樵谷	cai qiao gu	1
+采绿	cai lv	1
 采若	cai ruo	1
 里法特	li fa te	1
 重云	zhong yun	1
@@ -6462,6 +6540,7 @@ use_preset_vocabulary: true
 金砂之旅	jin sha zhi lv	1
 金礞	jin meng	1
 金翅鹏王之章	jin chi peng wang zhi zhang	1
+金翠	jin cui	1
 金色旋律的断章	jin se xuan lv de duan zhang	1
 金苹果群岛	jin ping guo qun dao	1
 金蕨	jin jue	1
@@ -6513,6 +6592,7 @@ use_preset_vocabulary: true
 铭随流镜	ming sui liu jing	1
 银冷杉木	yin leng shan mu	1
 银剑	yin jian	1
+银昼	yin zhou	1
 银瓶庭院	yin ping ting yuan	1
 银白古树	yin bai gu shu	1
 银翎溯月	yin ling su yue	1
@@ -6646,6 +6726,7 @@ use_preset_vocabulary: true
 阿尔维斯	a er wei si	1
 阿尔肯迪	a er ken di	1
 阿尔谢尼	a er xie ni	1
+阿尔谢尼耶夫	a er xie ni ye fu	1
 阿尤	a you	1
 阿山婆	a shan po	1
 阿巴图伊	a ba tu yi	1
@@ -6699,6 +6780,7 @@ use_preset_vocabulary: true
 阿维苏菈	a wei su la	1
 阿罗夏	a luo xia	1
 阿舎鲁	a she lu	1
+阿芙蕾莉亚	a fu lei li ya	1
 阿芬迪	a fen di	1
 阿茂	a mao	1
 阿莉妲	a li da	1
@@ -6721,6 +6803,7 @@ use_preset_vocabulary: true
 阿赫玛尔	a he ma er	1
 阿赫玛尔之眼	a he ma er zhi yan	1
 阿赫玛尔之须	a he ma er zhi xu	1
+阿赫玛托娃	a he ma tuo wa	1
 阿邦迪	a bang di	1
 阿里夫	a li fu	1
 阿釜	a fu	1
@@ -6767,6 +6850,7 @@ use_preset_vocabulary: true
 雅朵娃	ya duo wa	1
 雅洛	ya luo	1
 雅洛维娅	ya luo wei ya	1
+雅特维亚格	ya te wei ya ge	1
 雅罗斯拉夫	ya luo si la fu	1
 雅蕾希	ya lei xi	1
 雅诺夫	ya nuo fu	1
@@ -6924,6 +7008,7 @@ use_preset_vocabulary: true
 露草	lu cao	1
 霹雳收藏家	pi li shou cang jia	1
 青墟浦	qing xu pu	1
+青枰	qing ping	1
 青植之篇	qing zhi zhi pian	1
 青浪翻车鲀	qing lang fan che tun	1
 青莲	qing lian	1
@@ -6954,6 +7039,7 @@ use_preset_vocabulary: true
 韦尔纳	wei er na	1
 韦尔赛	wei er sai	1
 韦德林	wei de lin	1
+韦杰涅耶夫	wei jie nie ye fu	1
 韦西鸡	wei xi ji	1
 韦谢洛夫	wei xie luo fu	1
 音波共鸣点	yin bo gong ming dian	1
@@ -7167,6 +7253,7 @@ use_preset_vocabulary: true
 鱼鱼刨花	yu yu bao hua	1
 鱼鱼咏唱派	yu yu yong chang pai	1
 鲁什涅	lu shen nie	1
+鲁佐娃	lu zuo wa	1
 鲁哈维	lu ha wei	1
 鲁多夫	lu duo fu	1
 鲁斯坦	lu si tan	1
@@ -7262,6 +7349,7 @@ use_preset_vocabulary: true
 黛丝蕾	dai si lei	1
 黯淡棱镜	an dan leng jing	1
 齐娜伊达	qi na yi da	1
+齐曼格娃	qi man ge wa	1
 齐索斯琳娜	qi suo si lin na	1
 齐良诺夫	qi liang nuo fu	1
 齐诺维奇	qi nuo wei qi	1
